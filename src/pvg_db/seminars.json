@@ -9,7 +9,18 @@
     "time": "Selected Wednesdays, 1:00 PM SGT"
   },
   "upcoming": [
-    
+    {
+      "date": "17/12/2026 10:00",
+      "endTime": "11:00",
+      "timeZone": "SGT",
+      "tentative": true,
+      "speaker": "Jialong Wu",
+      "jobTitle": "Co-founder and Chief Research Officer",
+      "affiliation": "MirroS",
+      "title": "Code as a Foundational Representation for Physical RSI",
+      "abstract": "Recent advances in multimodal and physical intelligence have largely relied on end-to-end learning with implicit neural representations. In this talk, we explore code as a foundational representation for physical intelligence, broadly defined as language with explicit structure and well-defined semantics. We argue that code offers abstraction and compositionality, providing a natural bridge between today's digital intelligence and the physical world. Rather than replacing neural representations, code complements them by making knowledge and dynamics explicit, executable, and reusable. We present several explorations at MirroS: S-Space reveals structured spatial representations and motivates explicit computation; Code-as-World uses executable representations to understand physical dynamics; AgentGarten combines programmable dynamics with neural rendering to generate interactive worlds; and HarnessEval brings explicit structure to evaluation. Together, these efforts point toward Physical Recursive Self-Improvement (Physical RSI), where agents and world models continuously co-evolve through interaction, experimentation, and refinement.",
+      "bio": "Jialong Wu is the Co-founder and Chief Research Officer (CRO) of MirroS. He is also a final-year Ph.D. student at Tsinghua University, advised by Prof. Mingsheng Long. He obtained his bachelor’s degrees in Software Engineering (B.Eng.) and Mathematics and Applied Mathematics (B.Sc.) from Tsinghua University. His research aims to develop fundamental techniques toward general physical intelligence, with a particular focus on world models and broader interests in scalable reasoning and planning grounded in learned priors. Previously, he was a research intern on multimodal interaction and world models at ByteDance Seed, where he contributed to the post-training of Seed 1.5-VL, Seed 1.8, and Seed 2.0. He was a recipient of the 2025 ByteDance Scholarship, awarded to just 20 scholars across Asia."
+    }
   ],
   "archive": [
     {

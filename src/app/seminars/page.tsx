@@ -14,7 +14,10 @@ type SeminarLink = {
 };
 
 type SeminarItem = {
-  date: string;
+  date?: string;
+  endTime?: string;
+  timeZone?: string;
+  tentative?: boolean;
   speaker?: string;
   speakerUrl?: string;
   jobTitle?: string;
@@ -188,8 +191,8 @@ function formatDateParts(dateString: string) {
   };
 }
 
-function formatScheduleSlot(item: SeminarItem) {
-  const date = parseDate(item.date);
+function formatScheduleSlot(dateString: string) {
+  const date = parseDate(dateString);
 
   return {
     month: String(date.getMonth() + 1).padStart(2, "0"),
@@ -201,7 +204,7 @@ function formatScheduleSlot(item: SeminarItem) {
   };
 }
 
-function groupByYear(items: SeminarItem[]) {
+function groupByYear(items: (SeminarItem & { date: string })[]) {
   const groups = new Map<string, SeminarItem[]>();
 
   items.forEach((item) => {
@@ -228,15 +231,24 @@ function renderSeminarTable(items: SeminarItem[]) {
         </thead>
         <tbody>
           {items.map((item, index) => {
-            const schedule = formatScheduleSlot(item);
+            const schedule = item.date ? formatScheduleSlot(item.date) : null;
 
             return (
               <tr key={`${item.date}-${item.speaker}-${index}`} className="align-top bg-white">
                 <td className="border-b border-r border-gray-200 px-4 py-2 text-gray-800">
-                  <div className="min-w-[122px] space-y-1.5">
-                    <p className="text-sm leading-5">{`${schedule.weekday}, ${schedule.day}/${schedule.month}/${schedule.year}`}</p>
-                    <p className="pt-0.5 text-base font-medium leading-tight text-gray-900">{`${schedule.hour}:${schedule.minute}`}</p>
-                  </div>
+                  {schedule ? (
+                    <div className="min-w-[122px] space-y-1.5">
+                      <p className="text-sm leading-5">{`${schedule.weekday}, ${schedule.day}/${schedule.month}/${schedule.year}`}</p>
+                      <p className="pt-0.5 text-base font-medium leading-tight text-gray-900">
+                        {`${schedule.hour}:${schedule.minute}`}
+                        {item.endTime && `–${item.endTime}`}
+                        {item.timeZone && ` ${item.timeZone}`}
+                      </p>
+                      {item.tentative && <p className="text-sm text-gray-600">Tentative</p>}
+                    </div>
+                  ) : (
+                    <p className="text-sm leading-5">To be announced</p>
+                  )}
                 </td>
 
                 <td className="border-b border-r border-gray-200 px-5 py-2 text-gray-800">
@@ -267,10 +279,12 @@ function renderSeminarTable(items: SeminarItem[]) {
 }
 
 export default function SeminarPage() {
-  const upcoming = [...((seminarData.upcoming as unknown) as SeminarItem[])].sort(
-    (a, b) => parseDate(a.date).getTime() - parseDate(b.date).getTime(),
-  );
-  const archive = [...((seminarData.archive as unknown) as SeminarItem[])].sort(
+  const upcoming: SeminarItem[] = [...seminarData.upcoming];
+  upcoming.sort((a, b) => {
+    if (!a.date || !b.date) return Number(Boolean(b.date)) - Number(Boolean(a.date));
+    return parseDate(a.date).getTime() - parseDate(b.date).getTime();
+  });
+  const archive = [...seminarData.archive].sort(
     (a, b) => parseDate(b.date).getTime() - parseDate(a.date).getTime(),
   );
   const archiveGroups = groupByYear(archive);
