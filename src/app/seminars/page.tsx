@@ -108,13 +108,13 @@ function renderTitleSlot(item: SeminarItem) {
             {abstractText ? (
               <div>
                 <p className="text-xs font-medium text-blue-700 md:text-sm">Abstract</p>
-                <p className="mt-2">{abstractText}</p>
+                <p className="mt-2 whitespace-pre-line">{abstractText}</p>
               </div>
             ) : null}
             {item.bio ? (
               <div>
                 <p className="text-xs font-medium text-blue-700 md:text-sm">Bio</p>
-                <p className="mt-2">{item.bio}</p>
+                <p className="mt-2 whitespace-pre-line">{item.bio}</p>
               </div>
             ) : null}
           </div>
