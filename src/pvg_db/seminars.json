@@ -10,21 +10,6 @@
   },
   "upcoming": [
     {
-      "date": "10/12/2026 10:00",
-      "endTime": "11:00",
-      "timeZone": "SGT",
-      "speaker": "Kunhao Liu",
-      "speakerUrl": "https://kunhao-liu.github.io/",
-      "jobTitle": "Senior Researcher",
-      "affiliation": "Tencent ARC Lab",
-      "mode": "Virtual seminar",
-      "location": "CVL Meeting Room (N4-B1c-17)",
-      "zoomLink": "https://ntu-sg.zoom.us/j/82245955464?pwd=asc1FQaYRYba4kNywccTbDi8Srm5V2.1",
-      "title": "Towards Real-Time Video World Models",
-      "abstract": "Recent advances in video generative models have opened up new possibilities for building interactive world models that simulate dynamic environments in real time. However, moving from offline video generation to interactive world simulation introduces fundamental challenges, including inference latency, error accumulation, and long-term spatial consistency.\n\nIn this talk, I will present our recent efforts to address these challenges. First, I will introduce Rolling Forcing, an autoregressive video diffusion framework that enables real-time, long-horizon video generation while mitigating error accumulation. I will then present WorldCrafter, which incorporates implicit 3D-aware memory into video world models to enable spatially consistent and interactive world exploration. Finally, I will discuss the remaining challenges and future opportunities in building efficient, persistent, and interactive generative world models.",
-      "bio": "I obtained my PhD in Computer Science at Nanyang Technological University, under the supervision of Prof. Shijian Lu. During my PhD, I conducted research at ARC Lab, Tencent, with Dr. Wenbo Hu, and was a visiting researcher at the Max Planck Institute for Informatics, working with Prof. Christian Theobalt and Prof. Fangneng Zhan.\n\nMy research focuses on video generation, world models, and 3D generative modeling, with the broader goal of building general generative intelligence through video foundation models and world models."
-    },
-    {
       "date": "17/12/2026 10:00",
       "endTime": "11:00",
       "timeZone": "SGT",
