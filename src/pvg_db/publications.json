@@ -500,6 +500,58 @@
         ]
     },
     {
+        "date": "01/10/2026",
+        "image": "/videos/track4d_teaser.mp4",
+        "title": "Track4D: Representing Dense 3D Tracking for Video Diffusion Models",
+        "description": "Track4D turns a pretrained video diffusion model into a dense 3D point tracker by writing 3D tracks as a video it can generate.",
+        "type": ["conference"],
+        "projects": ["PhyWorld"],
+        "conference": "NeurIPS, 2026",
+        "topics": ["3D Tracking", "Diffusion Model", "4D Reconstruction", "Motion"],
+        "authors":
+        [
+            {
+                "name": "Yushi Lan",
+                "url": "https://nirvanalan.github.io/"
+            },
+            {
+                "name": "Zeren Jiang",
+                "url": "https://jzr99.github.io/"
+            },
+            {
+                "name": "Kelvin Li",
+                "url": "https://kelvinzli.github.io/"
+            },
+            {
+                "name": "Xingang Pan",
+                "url": "https://xingangpan.github.io/"
+            },
+            {
+                "name": "Chuanxia Zheng",
+                "url": "/people/~chuanxia"
+            },
+            {
+                "name": "Andrea Vedaldi",
+                "url": "https://www.robots.ox.ac.uk/~vedaldi/"
+            }
+        ],
+        "links":
+        [
+            {
+                "label": "website",
+                "url": "https://nirvanalan.github.io/projects/track4d/"
+            },
+            {
+                "label": "arxiv",
+                "url": "https://arxiv.org/abs/2611.15287"
+            },
+            {
+                "label": "code",
+                "url": "https://github.com/NIRVANALAN/Track4D"
+            }
+        ]
+    },
+    {
         "date": "17/06/2026",
         "image": "/videos/syn4d_teaser.mp4",
         "title": "Syn4D: A Multiview Synthetic 4D Dataset",
