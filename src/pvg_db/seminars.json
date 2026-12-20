@@ -8,11 +8,13 @@
     "location": "Nanyang Technological University, Singapore",
     "time": "Selected Wednesdays, 1:00 PM SGT"
   },
-  "upcoming": [
+  "upcoming": [],
+  "archive": [
     {
       "date": "17/12/2026 10:00",
       "endTime": "11:00",
       "speaker": "Jialong Wu",
+      "slides": "/slides/MirroS@PVG.pdf",
       "speakerUrl": "https://manchery.github.io/",
       "mode": "Virtual seminar",
       "location": "CVL Meeting Room (N4-B1c-17)",
@@ -22,9 +24,7 @@
       "title": "Code as a Foundational Representation for Physical RSI",
       "abstract": "Recent advances in multimodal and physical intelligence have largely relied on end-to-end learning with implicit neural representations. In this talk, we explore code as a foundational representation for physical intelligence, broadly defined as language with explicit structure and well-defined semantics. We argue that code offers abstraction and compositionality, providing a natural bridge between today's digital intelligence and the physical world. Rather than replacing neural representations, code complements them by making knowledge and dynamics explicit, executable, and reusable. We present several explorations at MirroS: S-Space reveals structured spatial representations and motivates explicit computation; Code-as-World uses executable representations to understand physical dynamics; AgentGarten combines programmable dynamics with neural rendering to generate interactive worlds; and HarnessEval brings explicit structure to evaluation. Together, these efforts point toward Physical Recursive Self-Improvement (Physical RSI), where agents and world models continuously co-evolve through interaction, experimentation, and refinement.",
       "bio": "Jialong Wu is the Co-founder and Chief Research Officer (CRO) of MirroS. He is also a final-year Ph.D. student at Tsinghua University, advised by Prof. Mingsheng Long. He obtained his bachelor’s degrees in Software Engineering (B.Eng.) and Mathematics and Applied Mathematics (B.Sc.) from Tsinghua University. His research aims to develop fundamental techniques toward general physical intelligence, with a particular focus on world models and broader interests in scalable reasoning and planning grounded in learned priors. Previously, he was a research intern on multimodal interaction and world models at ByteDance Seed, where he contributed to the post-training of Seed 1.5-VL, Seed 1.8, and Seed 2.0. He was a recipient of the 2025 ByteDance Scholarship, awarded to just 20 scholars across Asia."
-    }
-  ],
-  "archive": [
+    },
     {
       "date": "24/09/2026 09:00",
       "speaker": "Stan Szymanowicz",
@@ -37,13 +37,6 @@
       "mode": "Virtual seminar",
       "zoomLink": "https://ntu-sg.zoom.us/j/82245955464?pwd=asc1FQaYRYba4kNywccTbDi8Srm5V2.1",
       "location": "CVL Meeting Room (N4-B1c-17)",
-      "slides": "",
-      "recording": [
-            {
-            "label": "",
-            "url": ""
-            }
-        ],
       "type": ["event"],
       "id": "selected"
     },
@@ -59,7 +52,6 @@
       "mode": "Virtual seminar",
       "zoomLink": "https://ntu-sg.zoom.us/j/89388534861?pwd=XTStZbwwfqdcLvHfKzPGcjIZAeyEQI.1",
       "location": "CVL Meeting Room (N4-B1c-17)",
-      "slides": "",
       "recording": [
             {
             "label": "Recording (Google Drive)",
@@ -97,7 +89,6 @@
       "mode": "In-person seminar",
       "zoomLink": "",
       "location": "LT 10 (LT1, NS4-04-41)",
-      "slides": "",
       "type": ["event"],
       "id": "selected"
     },
@@ -129,7 +120,6 @@
       "mode": "In-person seminar",
       "zoomLink": "",
       "location": "CVL Meeting Room (N4-B1c-17)",
-      "slides": "",
       "type": ["event"],
       "id": "unselected"
     },
@@ -177,7 +167,6 @@
       "mode": "In-person seminar",
       "zoomLink": "",
       "location": "Tutorial Room 1 (TR1, NS4-05-79)",
-      "slides": "",
       "type": ["event"],
       "id": "selected"
     },
