@@ -1,5 +1,30 @@
 [
     {
+        "date": "07/10/2026",
+        "title": "Three papers accepted at ICLR'27",
+        "description": "Papers accepted: Artisan, Gen4P, BRepLift",
+        "type": "publication",
+        "id": "selected",
+        "links":
+            [
+                {
+                    "name": "Artisan",
+                    "text": "Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark",
+                    "url": "https://physicalvision.github.io/artisan/"
+                },
+                {
+                    "name": "Gen4P",
+                    "text": "Gen4P: Video Generators Are 4D Perceivers",
+                    "url": "https://gen4p.github.io/"
+                },
+                {
+                    "name": "BRepLift",
+                    "text": "BRepLift: B-Rep Reconstruction with Shared 3D Foundation Priors",
+                    "url": ""
+                }
+            ]
+    },
+    {
         "date": "10/10/2026",
         "title": "Hangwei Zhang and Chuanxia Zheng are recognized as NeurIPS'26 Top Reviewer and AC, respectively",
         "description": "",
@@ -129,7 +154,7 @@
         "title": "One paper accepted by 3DV'26; One paper accepted at ICLR'26; Three papers accepted at CVPR'26",
         "description": "Papers accepted: Particulate, MotionCrafter, Mesh4D, NOVA3R and SplatFusion",
         "type": "publication",
-        "id": "selected",
+        "id": "unselected",
         "links":
             [
                 {

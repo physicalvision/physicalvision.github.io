@@ -1,12 +1,53 @@
 [
     {
         "date": "20/10/2026",
+        "image": "/videos/corrflow_teaser.mp4",
+        "title": "CorrFlow: Self-Correcting Flow Matching",
+        "description": "A lightweight refiner learns to correct the base model's velocity at each sampling step.",
+        "type": ["preprint"],
+        "projects": ["PhyWorld"],
+        "preprint": "arXiv, 2026",
+        "id": "selected",
+        "topics": ["Physics", "Diffusion Model", "Video Generation"],
+        "authors":
+        [
+            {
+                "name": "Hangwei Zhang",
+                "url": "https://fogradio.github.io/"
+            },
+            {
+                "name": "Nathan Rouillé",
+                "url": "https://www.linkedin.com/in/nathanrouille/"
+            },
+            {
+                "name": "Chuanxia Zheng",
+                "url": "/people/~chuanxia"
+            }
+        ],
+        "links":
+        [
+            {
+                "label": "website",
+                "url": "https://fogradio.github.io/corrflow-project/"
+            },
+            {
+                "label": "arxiv",
+                "url": "https://arxiv.org/abs/2610.24750"
+            },
+            {
+                "label": "code",
+                "url": "https://github.com/fogradio/CorrFlow"
+            }
+        ]
+    },
+    {
+        "date": "20/10/2026",
         "image": "/videos/artisan_teaser.mp4",
         "title": "Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark",
         "description": "Artisan is a multi-agent system that adds physics-simulation feedback to articulated 3D asset generation, together with a benchmark for evaluating how generated objects look, move, and function.",
         "type": ["preprint"],
         "projects": ["PhyWorld"], 
-        "preprint": "arXiv, 2026",
+        "preprint": "ICLR, 2027",
         "id": "selected",
         "topics": ["Articulated", "Agentic", "Physics", "Dataset"],
         "authors":
@@ -75,7 +116,7 @@
         "description": "Gen4P repurposes a video generator for feed-forward 4D perception, with single-pass encoding and continuous-time embeddings.",
         "type": ["preprint"],
         "projects": ["PhyWorld"], 
-        "preprint": "arXiv, 2026",
+        "preprint": "ICLR, 2027",
         "id": "selected",
         "topics": ["4D Reconstruction", "Depth Estimation", "Motion"],
         "authors":
@@ -110,47 +151,6 @@
             {
                 "label": "code",
                 "url": "https://github.com/yitongx/Gen4P"
-            }
-        ]
-    },
-        {
-        "date": "20/10/2026",
-        "image": "/videos/corrflow_teaser.mp4",
-        "title": "CorrFlow: Self-Correcting Flow Matching",
-        "description": "A lightweight refiner learns to correct the base model's velocity at each sampling step.",
-        "type": ["preprint"],
-        "projects": ["PhyWorld"],
-        "preprint": "arXiv, 2026",
-        "id": "selected",
-        "topics": ["Physics", "Diffusion Model", "Video Generation"],
-        "authors":
-        [
-            {
-                "name": "Hangwei Zhang",
-                "url": "https://fogradio.github.io/"
-            },
-            {
-                "name": "Nathan Rouillé",
-                "url": "https://www.linkedin.com/in/nathanrouille/"
-            },
-            {
-                "name": "Chuanxia Zheng",
-                "url": "/people/~chuanxia"
-            }
-        ],
-        "links":
-        [
-            {
-                "label": "website",
-                "url": "https://fogradio.github.io/corrflow-project/"
-            },
-            {
-                "label": "arxiv",
-                "url": "https://arxiv.org/abs/2610.24750"
-            },
-            {
-                "label": "code",
-                "url": "https://github.com/fogradio/CorrFlow"
             }
         ]
     },
